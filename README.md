@@ -1,3 +1,17 @@
+# A 108,116-block covering for C(94, 13, 5)
+
+**Corey R. Ptaszenski ? Slid Phi Labs, inc**
+
+[Read the preprint](geometry/Ptaszenski-108116.pdf) ? [Download the supplementary files](https://github.com/ceedot-rock/covering-94-13-5/releases/download/v3.0.0/Ptaszenski-108116-supplement.zip) ? [Review the construction](geometry/README.md)
+
+This preprint is open for independent review. It gives a covering with 17,120 fewer blocks than the earlier product construction below. All 54,891,018 five-sets are covered. The result is an upper bound. Optimality and global priority remain unconfirmed.
+
+With Python and NumPy installed, run `python geometry/verify_witness.py` from the repository root to verify the explicit blocks. To reconstruct the design from the saved trials and check the reductions, run `python geometry/reduce_pairs.py`. In the standalone supplement, omit the `geometry/` prefix.
+
+Please report independent checks, corrections, and prior constructions in [Issues](https://github.com/ceedot-rock/covering-94-13-5/issues).
+
+---
+
 # Product constructions for covering designs
 
 [Read the preprint](Covering-bounds.pdf) by Corey R. Ptaszenski, Slid Phi Labs, inc. [Public release of the 94-point result](https://github.com/ceedot-rock/covering-94-13-5/releases/tag/v1.0.0).
