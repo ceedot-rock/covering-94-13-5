@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this construction and its underlying La Jolla data."
+title: "A 125,236-block covering for C(94, 13, 5)"
+version: "1.0.0"
+authors:
+  - family-names: Ptaszenski
+    given-names: Corey R.
+    affiliation: "Slid Phi Labs, inc"
+repository-code: "https://github.com/ceedot-rock/covering-94-13-5"
