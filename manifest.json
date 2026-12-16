@@ -1,0 +1,702 @@
+{
+  "components/25-11-5.bin": {
+    "blocks": 226,
+    "sha256": "3d9cf273fa0298c7ae2af83aac5ae9279be9d80c3b401449168cc645171994fc",
+    "LJCR_bound": 226,
+    "credit": "Franco Atzeni"
+  },
+  "components/25-13-6.bin": {
+    "blocks": 229,
+    "sha256": "563f7e201a88af48205984929486c2e58160c8b425b8682bd39cd51773dab3fe",
+    "LJCR_bound": 229,
+    "credit": "dbr58"
+  },
+  "components/25-4-2.bin": {
+    "blocks": 50,
+    "sha256": "4b57de8423a3e4d8d9d1e005658cb17e902d07082b15149159e22b2f2c262d38",
+    "LJCR_bound": 50,
+    "credit": "JCD article"
+  },
+  "components/25-7-3.bin": {
+    "blocks": 83,
+    "sha256": "d639a804fc9ee6c2740cae1168a095ef6a2f4a61213ffcfd1eb89dc8d9771029",
+    "LJCR_bound": 83,
+    "credit": "Roy Gourgi"
+  },
+  "components/25-8-4.bin": {
+    "blocks": 263,
+    "sha256": "8ff8d72b12f41153b7e56aeac3ff16f8caeee6957506501d1e5a057cbed13fbc",
+    "LJCR_bound": 263,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/28-10-5.bin": {
+    "blocks": 738,
+    "sha256": "65476d650a801b0a31812bb5c924e9fcdf548944418202a645a67f99261d6ea8",
+    "LJCR_bound": 738,
+    "credit": "Marco Meoli"
+  },
+  "components/28-12-6.bin": {
+    "blocks": 924,
+    "sha256": "8759b05882a91b623f1a0150c855b8d0482c3d9e3d12ac2b1bd91a60dcc7869f",
+    "LJCR_bound": 924,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/28-4-2.bin": {
+    "blocks": 63,
+    "sha256": "6a347c007640e4c1809b434d991117ce03937633766a2839dddea6bc524cd5f9",
+    "LJCR_bound": 63,
+    "credit": "JCD article"
+  },
+  "components/28-6-3.bin": {
+    "blocks": 185,
+    "sha256": "e31edceb138178d89abd1ca218f32f1317a643956d836504ee7010dcadc63d0c",
+    "LJCR_bound": 185,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/28-8-4.bin": {
+    "blocks": 402,
+    "sha256": "80ed5d80d2589101139dbedbffa6409f1371203b162f5801404a302f27efcb3f",
+    "LJCR_bound": 402,
+    "credit": "Sveta Marjanovic"
+  },
+  "components/31-10-3.bin": {
+    "blocks": 48,
+    "sha256": "9848622a73767f44c2bc7ece6891774ee7f8758134a21c87a6c8d3e0620a74fd",
+    "LJCR_bound": 48,
+    "credit": ""
+  },
+  "components/31-13-4.bin": {
+    "blocks": 80,
+    "sha256": "c61a9df29ce7c485aa80749b9b35f40b8b202f91920fe378fd596f28646995c4",
+    "LJCR_bound": 80,
+    "credit": "Jan de Heer"
+  },
+  "components/31-15-4.bin": {
+    "blocks": 31,
+    "sha256": "45a8571d048f89c2fea8d5836602f5e15995ac6042bb66a7d9e91b63ed21b3e5",
+    "LJCR_bound": 31,
+    "credit": "JCD article"
+  },
+  "components/31-16-5.bin": {
+    "blocks": 62,
+    "sha256": "e38fb4d66f1b77215363c5047a7eefc67d0861e3d20ca61cc6fe97f50083af8b",
+    "LJCR_bound": 62,
+    "credit": "JCD article"
+  },
+  "components/31-17-6.bin": {
+    "blocks": 131,
+    "sha256": "4b1ec662486686041bf609ea8e35dbbbeba5f00185ef3802173bca81c72c33c3",
+    "LJCR_bound": 131,
+    "credit": "Franco Atzeni"
+  },
+  "components/31-20-6.bin": {
+    "blocks": 63,
+    "sha256": "af017f7f28b327df1df52893a5a452f3e894ed6ca0d73ceab85450a043f64783",
+    "LJCR_bound": 63,
+    "credit": "Alessandro Jurcovich"
+  },
+  "components/31-21-7.bin": {
+    "blocks": 87,
+    "sha256": "533477791b81008182004b5d266cb2d09abff3c0c159171b08cbabb92c84bb06",
+    "LJCR_bound": 87,
+    "credit": "Alessandro Jurcovich"
+  },
+  "components/31-23-7.bin": {
+    "blocks": 29,
+    "sha256": "6296c56e0adea0381ac29bc1f8b85e7684de0d09bf923319a7c72ee29e9b51d4",
+    "LJCR_bound": 29,
+    "credit": "LJCR"
+  },
+  "components/31-5-2.bin": {
+    "blocks": 50,
+    "sha256": "eca303ebf12e787c6b7e5ad1e99e0de82883032d6333a08ef4ea9dfc4632e186",
+    "LJCR_bound": 50,
+    "credit": "JCD article"
+  },
+  "components/31-6-2.bin": {
+    "blocks": 31,
+    "sha256": "792fc8b75c3d6d3af19f64359cd46cc77590b476c42c8360a577c2d15e382f7b",
+    "LJCR_bound": 31,
+    "credit": "JCD article"
+  },
+  "components/31-9-3.bin": {
+    "blocks": 73,
+    "sha256": "fe4ad63294199275847235ce4a1ad28ea68b743255f30c4f7226ec1ae6b7a421",
+    "LJCR_bound": 73,
+    "credit": "Kamal Fadlaoui"
+  },
+  "components/32-11-4.bin": {
+    "blocks": 176,
+    "sha256": "6f722977afa79aa92a0c0d6a30158f3eea814f71f303906f119611967d40a81b",
+    "LJCR_bound": 176,
+    "credit": "Sveta Marjanovic"
+  },
+  "components/32-12-5.bin": {
+    "blocks": 543,
+    "sha256": "7c2c9264cd21fa1d42e8d1ceabf5ddab46e947388eaaf8e7bd6eb7a54368870a",
+    "LJCR_bound": 543,
+    "credit": "Sveta Marjanovic"
+  },
+  "components/32-13-5.bin": {
+    "blocks": 341,
+    "sha256": "210091866b8abb50511b0c9cc023e55d996953189d0c16cba93fe99fc60613c9",
+    "LJCR_bound": 341,
+    "credit": "Alessandro Jurcovich"
+  },
+  "components/32-16-6.bin": {
+    "blocks": 242,
+    "sha256": "f17248eec1d7881acf61c924253376ee3460f686a41027726b1d6c20c2fe7865",
+    "LJCR_bound": 242,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/32-17-7.bin": {
+    "blocks": 614,
+    "sha256": "1e558ff035966596d91127a1230aaeb08d662e02a5d1402b827c5b182d381766",
+    "LJCR_bound": 614,
+    "credit": "Franco Atzeni"
+  },
+  "components/32-4-2.bin": {
+    "blocks": 88,
+    "sha256": "75b85e18ec856a16fd27d18c1710fedc72bce96ad1dcefcc6570d122416bf5bf",
+    "LJCR_bound": 88,
+    "credit": "JCD article"
+  },
+  "components/32-5-2.bin": {
+    "blocks": 52,
+    "sha256": "cecfe2892059f84c12975b4af76dd2ae0f3c00aedf72845190ff13eff5e0bbaa",
+    "LJCR_bound": 52,
+    "credit": "Jan de Heer"
+  },
+  "components/32-8-3.bin": {
+    "blocks": 106,
+    "sha256": "a1e8802159c0ad0db7665ab7ce9e3710e8a037be2320edc4cbbb59a3c9cfd362",
+    "LJCR_bound": 106,
+    "credit": "Jan de Heer"
+  },
+  "components/32-8-4.bin": {
+    "blocks": 620,
+    "sha256": "ebbef667a4a25d87e0850b0133238c1cb758a5969f9bd4788a2a1fb667706b60",
+    "LJCR_bound": 620,
+    "credit": "JCD article"
+  },
+  "components/33-10-5.bin": {
+    "blocks": 1687,
+    "sha256": "54d7a2b372e9d1133ab5c022de8d8d89466d26ec195eee73017224511fa142d7",
+    "LJCR_bound": 1687,
+    "credit": "A. West"
+  },
+  "components/33-12-5.bin": {
+    "blocks": 667,
+    "sha256": "8e7d5f12c7e5f14ff40a7924321c650512e4b37056a9a5f8e75ce654fa90e260",
+    "LJCR_bound": 667,
+    "credit": "Marco Meoli"
+  },
+  "components/33-12-6.bin": {
+    "blocks": 2740,
+    "sha256": "47ef0bb4532f28d4fe0914b5d4a8be3bc5acb77639b9988fcd41150607c205ff",
+    "LJCR_bound": 2740,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/33-13-5.bin": {
+    "blocks": 404,
+    "sha256": "7d4c9d1b6dad4b44a5df030cdd19c57dd50586fe9e52946c539a494ba8cebe28",
+    "LJCR_bound": 404,
+    "credit": "Franco Atzeni"
+  },
+  "components/33-15-6.bin": {
+    "blocks": 657,
+    "sha256": "f87bb18a40c81d75a42abbac2880ba84ecd05beaca57241b94e3d2401f513f39",
+    "LJCR_bound": 657,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/33-16-6.bin": {
+    "blocks": 394,
+    "sha256": "d5ec1cd79003256cdf87c588055849c64ba00953b6529e78d9ef04d081865256",
+    "LJCR_bound": 394,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/33-17-7.bin": {
+    "blocks": 757,
+    "sha256": "1f0f7f3e25662e0a9e3fd063567a049f3deca8e4a3142e55ad2f5447bdffb7d8",
+    "LJCR_bound": 757,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/33-18-7.bin": {
+    "blocks": 445,
+    "sha256": "ba84ab1cc4ff6e8d1e9f300d07082d648e2635642d3c17bb232efbd09909d266",
+    "LJCR_bound": 445,
+    "credit": "Franco Atzeni"
+  },
+  "components/33-4-2.bin": {
+    "blocks": 91,
+    "sha256": "6026db6554d8368eab289918f40719502be1eea0cffde4523bb9eb852bf36893",
+    "LJCR_bound": 91,
+    "credit": "Mathias Liesener"
+  },
+  "components/33-5-2.bin": {
+    "blocks": 54,
+    "sha256": "12da82a45d91f8355592bb101ff104b45eba15c944ce3fd88b5b78d9ab9b6776",
+    "LJCR_bound": 54,
+    "credit": "Bluskov and Sidorenko"
+  },
+  "components/33-6-3.bin": {
+    "blocks": 333,
+    "sha256": "09603f4d712486a46ef58ef63a3e1f640bf099afd3eea7b44ed19dc430d36994",
+    "LJCR_bound": 333,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/33-8-4.bin": {
+    "blocks": 785,
+    "sha256": "40301ecf1a51f7bc943445d4c6ebe09d36f3c0210453e5d1e59e08d46195b850",
+    "LJCR_bound": 785,
+    "credit": ""
+  },
+  "components/33-9-3.bin": {
+    "blocks": 80,
+    "sha256": "276917129849aab95fb9f193d1b10e4c570046f8cd1546fa19f7956cd43b3f01",
+    "LJCR_bound": 80,
+    "credit": "Flavio Perona"
+  },
+  "components/33-9-4.bin": {
+    "blocks": 461,
+    "sha256": "ae1354adddcf9fcad0d938205312d2caa6163de9bb153bff183853b2892e8918",
+    "LJCR_bound": 461,
+    "credit": "Anastasios Tampakis"
+  },
+  "components/35-14-5.bin": {
+    "blocks": 348,
+    "sha256": "9e55005665ac405bdb45f6992a1c7f450a0df1240ea5ddc2ff221a51587dc240",
+    "LJCR_bound": 348,
+    "credit": "Franco Atzeni"
+  },
+  "components/35-16-6.bin": {
+    "blocks": 582,
+    "sha256": "24359b0352136aac4adab15f6b06961b03d431a03f5a1753424d44297d006fd3",
+    "LJCR_bound": 582,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/35-18-7.bin": {
+    "blocks": 822,
+    "sha256": "ac2899fbb7609b3e565ada4ee880c3f762002363e299627c82343a0cfab3c0c6",
+    "LJCR_bound": 822,
+    "credit": "A. West"
+  },
+  "components/35-5-2.bin": {
+    "blocks": 63,
+    "sha256": "fd7810931dae973c31457e1bbec52c30db2876184613118dfd6aa73af4a2e4bf",
+    "LJCR_bound": 63,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/35-9-3.bin": {
+    "blocks": 103,
+    "sha256": "b1f06ca8300c18d6d3b314dae5b72d6240a89f864eaa964277641ec6013e0091",
+    "LJCR_bound": 103,
+    "credit": "Marco Meoli"
+  },
+  "components/35-9-4.bin": {
+    "blocks": 628,
+    "sha256": "b1292a1d1d8041ae5586b5ce4f88e3e492b5116261640fd24096a8647e6238dc",
+    "LJCR_bound": 628,
+    "credit": "Anastasios Tampakis"
+  },
+  "components/38-11-3.bin": {
+    "blocks": 74,
+    "sha256": "91e8204a2dcab21943144a6de806970676e672f018320e00c3359464b2babe65",
+    "LJCR_bound": 74,
+    "credit": "kleszek"
+  },
+  "components/38-12-4.bin": {
+    "blocks": 261,
+    "sha256": "82a4113ee6c6b2a3f64bc0c74a6c7bbdfff1ff2d8f72264a0575257e6339e50c",
+    "LJCR_bound": 261,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/38-14-4.bin": {
+    "blocks": 113,
+    "sha256": "6d16bcc28d64f65a89a7b9b721852e66dd682cb360f3d8ea89e44164ed513c90",
+    "LJCR_bound": 113,
+    "credit": "Franco Atzeni"
+  },
+  "components/38-16-5.bin": {
+    "blocks": 251,
+    "sha256": "82c9335386a92d27c890dd99512241d94c7b76410022640ec9c1a30dbb81a269",
+    "LJCR_bound": 251,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/38-20-6.bin": {
+    "blocks": 172,
+    "sha256": "6bd00c074e3b577aa7748b5039ab91c48001069e8536625a0b7bda1030714569",
+    "LJCR_bound": 172,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/38-22-7.bin": {
+    "blocks": 236,
+    "sha256": "4ee793f8f7c02f61aa0ad010ebcbfbecfbbaed5ad95ce14f58aa94a17c0342ae",
+    "LJCR_bound": 236,
+    "credit": "Franco Atzeni"
+  },
+  "components/38-23-7.bin": {
+    "blocks": 188,
+    "sha256": "3277281ed952b71c7fc301c91c1caf684b5f6058cfb75b7b1518afd45342d001",
+    "LJCR_bound": 188,
+    "credit": "Dietmar Pree"
+  },
+  "components/38-25-8.bin": {
+    "blocks": 216,
+    "sha256": "5fa9e0a8819e7e7355cf34c9cef7bab2c7046ffb63c1406832d21ec04c61e998",
+    "LJCR_bound": 216,
+    "credit": "Dietmar Pree"
+  },
+  "components/38-6-2.bin": {
+    "blocks": 51,
+    "sha256": "25f70736ec0320538830661f3f6488ec7487cd07a6be9b3d63078792ca12db8b",
+    "LJCR_bound": 51,
+    "credit": "A. West"
+  },
+  "components/38-7-2.bin": {
+    "blocks": 39,
+    "sha256": "3e68494bb3aef1b9b5c39980ea4147c513ff02fa995f6fa7f35a7b6f6f3006c6",
+    "LJCR_bound": 39,
+    "credit": "Colin Barker"
+  },
+  "components/38-9-3.bin": {
+    "blocks": 131,
+    "sha256": "7be1bd4307f3dee59bc8b682a3c845b68bec6745e2e4ebe5c49958631b4e0873",
+    "LJCR_bound": 131,
+    "credit": "Franco Atzeni"
+  },
+  "components/39-13-4.bin": {
+    "blocks": 195,
+    "sha256": "9dd4770ac3f5cfe7c3c0116a623746341ddaecc136333e4a44641847839e8d7b",
+    "LJCR_bound": 195,
+    "credit": "Franco Atzeni"
+  },
+  "components/39-16-5.bin": {
+    "blocks": 294,
+    "sha256": "35494b34cdf3d236d9f9e322edc570fc37dbf38d1ce77d0944bcbe55f408028b",
+    "LJCR_bound": 294,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/39-19-6.bin": {
+    "blocks": 282,
+    "sha256": "4e4298cbc7b033c6c5a3d3279a14ec3edc4b59e0cf2eddcd8044e6b0de383493",
+    "LJCR_bound": 282,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/39-22-7.bin": {
+    "blocks": 272,
+    "sha256": "d145a74772882417742d93ddfca6b536706f31f64da55b4229a3930e136a9849",
+    "LJCR_bound": 272,
+    "credit": "Franco Atzeni"
+  },
+  "components/39-25-8.bin": {
+    "blocks": 263,
+    "sha256": "27f32c6e01b76492ddc4edf5fb4c9b026b2b293280e3361b76764db34b664157",
+    "LJCR_bound": 263,
+    "credit": "Franco Atzeni"
+  },
+  "components/39-5-2.bin": {
+    "blocks": 78,
+    "sha256": "2a1d1fb120f33bb33ec5371c58075a44e3ede6b1a9fe83783e8fca90be171a8c",
+    "LJCR_bound": 78,
+    "credit": "Colin Barker"
+  },
+  "components/39-9-3.bin": {
+    "blocks": 139,
+    "sha256": "42b36474a4409b71ec62d8d10ff9ac23eeab54a3e9b014d1b459d9a8cc285d81",
+    "LJCR_bound": 139,
+    "credit": "Franco Atzeni"
+  },
+  "components/40-11-5.bin": {
+    "blocks": 2822,
+    "sha256": "a5e56bbe7643698e4f207f7d3842e79c2d287c61404cac2f23c4f54bfd9021f4",
+    "LJCR_bound": 2822,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/40-5-2.bin": {
+    "blocks": 82,
+    "sha256": "e09c4ad8118dc9e2d97fe44e0b2449f8506a08d0bbcb2a956693be9314e6ac14",
+    "LJCR_bound": 82,
+    "credit": "LJCR"
+  },
+  "components/40-6-3.bin": {
+    "blocks": 563,
+    "sha256": "a5310aa0886f285ac0aa7adf16de77a51c983deb4c7ede19537ee835510b2d2f",
+    "LJCR_bound": 563,
+    "credit": "Alessandro Jurcovich"
+  },
+  "components/40-9-4.bin": {
+    "blocks": 1114,
+    "sha256": "9b622dbf27a18267caf84b340667edad6c27924ac85144f94a4e1b942dd371ac",
+    "LJCR_bound": 1114,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/41-11-5.bin": {
+    "blocks": 3060,
+    "sha256": "c0462da1a217b119fb8452c78027e3bc0cf28a7761e4db02e93be3cfb0caf412",
+    "LJCR_bound": 3060,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/41-13-6.bin": {
+    "blocks": 8383,
+    "sha256": "9624b2a24297d442626674003e04702794fd3817686a15669bedb50e271f6933",
+    "LJCR_bound": 8383,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/41-5-2.bin": {
+    "blocks": 82,
+    "sha256": "a305ccdec46c0080ea5f35b60ae7b166b98791af8cc32c90f259a7b0ebeaa910",
+    "LJCR_bound": 82,
+    "credit": "Colin Barker"
+  },
+  "components/41-6-3.bin": {
+    "blocks": 574,
+    "sha256": "e6f0d53234364f7a4f38218847b9f9f64211520e5a57b70bc929fe3b95e71da3",
+    "LJCR_bound": 574,
+    "credit": "LJCR"
+  },
+  "components/41-9-4.bin": {
+    "blocks": 1253,
+    "sha256": "42c6f0901804f5daa418c22b08d8bd00aaf066b3985cb55aa751b35f993e97bf",
+    "LJCR_bound": 1253,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/48-12-4.bin": {
+    "blocks": 581,
+    "sha256": "3a10f60ba671d2a2bd95a9eda1e845e585f5d27603a972c72903e364c0ac9822",
+    "LJCR_bound": 581,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/48-12-5.bin": {
+    "blocks": 3858,
+    "sha256": "7581eb0febb6c1bdb68194ecedaa937534d8085df32269ee0498d55aa8075fdf",
+    "LJCR_bound": 3858,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/48-16-5.bin": {
+    "blocks": 759,
+    "sha256": "7707cbd9f2d6fc1f1054b7f18d7895e67f2a699679834a14d648dcf588538cfd",
+    "LJCR_bound": 759,
+    "credit": "LJCR"
+  },
+  "components/48-16-6.bin": {
+    "blocks": 6016,
+    "sha256": "b864b3b6352a1ecf738f39e9d8cc9b8539db0337306ad59fcee2e588c3944b6f",
+    "LJCR_bound": 6016,
+    "credit": "LJCR"
+  },
+  "components/48-18-6.bin": {
+    "blocks": 2476,
+    "sha256": "dd32969284e89d004326be37b0570887d3a97655467c9939519dd76fb86d4200",
+    "LJCR_bound": 2476,
+    "credit": "Marco Meoli"
+  },
+  "components/48-21-6.bin": {
+    "blocks": 831,
+    "sha256": "12742c97882018d525fbf826fcef7c522a075858626a0837df76cdec62774a20",
+    "LJCR_bound": 831,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/48-21-7.bin": {
+    "blocks": 3285,
+    "sha256": "8dd14db49aedd4b191824829ca12d821c20ec48997d91e9a64b855f203011796",
+    "LJCR_bound": 3285,
+    "credit": "LJCR"
+  },
+  "components/48-23-7.bin": {
+    "blocks": 1390,
+    "sha256": "f177dc4f5d4b1292af842f001bb28841ec2f006b41ea8b5ecdd72af2fde7e369",
+    "LJCR_bound": 1390,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/48-5-2.bin": {
+    "blocks": 117,
+    "sha256": "c8e0b2af366e84bf5c02ccbe40e68a6b96356aee680781f65d525eabb1300255",
+    "LJCR_bound": 117,
+    "credit": "Anastasios Tampakis"
+  },
+  "components/48-7-2.bin": {
+    "blocks": 56,
+    "sha256": "1f7a2fcb78bd392191c279e360210ac0d491641ddc4bec4d0451c17e4bbe0b5e",
+    "LJCR_bound": 56,
+    "credit": "Colin Barker"
+  },
+  "components/48-8-3.bin": {
+    "blocks": 349,
+    "sha256": "a567df39dbf40c16b49c01252985575b51fa52a32810321b9af58f3eea9130a2",
+    "LJCR_bound": 349,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/48-9-3.bin": {
+    "blocks": 292,
+    "sha256": "2835c57a8c7d4e688364c39214771cdd3ce8e6ce623ed550f528849c64e1614f",
+    "LJCR_bound": 292,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/50-13-4.bin": {
+    "blocks": 575,
+    "sha256": "2a3c8d8d234a441469eeaf9c1d7d3f477f43a53dabf3eaaf7db0570d2cdceee5",
+    "LJCR_bound": 575,
+    "credit": "Franco Atzeni"
+  },
+  "components/50-17-5.bin": {
+    "blocks": 822,
+    "sha256": "a85d2b90eeb628b12fec8f5a69fa2a3ba0562fdd10fdfb279f3097036980c4e9",
+    "LJCR_bound": 822,
+    "credit": "Franco Atzeni"
+  },
+  "components/50-20-6.bin": {
+    "blocks": 1574,
+    "sha256": "209f404c07cbd34bf59b88393d97dd79d5205a813c81d01c7512db7dc5447c4e",
+    "LJCR_bound": 1574,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/50-23-7.bin": {
+    "blocks": 2108,
+    "sha256": "47f2e15a7e565313aa30aab594dab70cbb1bd92bdbed6b971a81a427b5d73ca0",
+    "LJCR_bound": 2108,
+    "credit": "Terenzio Lazzarotto"
+  },
+  "components/50-7-2.bin": {
+    "blocks": 65,
+    "sha256": "cc7d2d51600382fdddf3d646c62dd4ae4f90f39204d825b69879db9d3dcfe9fc",
+    "LJCR_bound": 65,
+    "credit": "Colin Barker"
+  },
+  "components/50-8-3.bin": {
+    "blocks": 350,
+    "sha256": "c17a72a0b2559b4fce303bd61406950907a33e71d7069871c5ae8f36ab9fbb2b",
+    "LJCR_bound": 350,
+    "credit": "Jan de Heer"
+  },
+  "components/6-4-2.bin": {
+    "blocks": 3,
+    "sha256": "c5ee8bcc8eb6e4b08b85b30d45c50c86497eb2581f155130fc10bd5e3f20d6c4",
+    "LJCR_bound": 3,
+    "credit": "JCD article"
+  },
+  "components/73-10-5.bin": {
+    "blocks": 143485,
+    "sha256": "532507237ea25eb1277b66e7203e55d9836ef5e4fcd08808cf1efc41853b702a",
+    "LJCR_bound": 143485,
+    "credit": "Bluskov and Sidorenko"
+  },
+  "components/73-8-4.bin": {
+    "blocks": 23207,
+    "sha256": "f60feffbe7526ba5b95619a3d04e63b631a418658e74cc2a716ad186ac2514e9",
+    "LJCR_bound": 23207,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/86-3-2.bin": {
+    "blocks": 1233,
+    "sha256": "1bbd511ef60675ffe5882bec87abf079e3b0b49f207e37503cc4ec824e6a9b0f",
+    "LJCR_bound": 1233,
+    "credit": "Colin Barker"
+  },
+  "components/86-6-3.bin": {
+    "blocks": 5117,
+    "sha256": "a8a58c24f7a58b4ec4eea4c944af0cf03841a97003b6b2be787a0b24c591a482",
+    "LJCR_bound": 5117,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "components/86-7-4.bin": {
+    "blocks": 96615,
+    "sha256": "745a2f3b8e62f39edb75cd30f4fa5e92ec4d116ceded25dc3d37aeacc14536d8",
+    "LJCR_bound": 96615,
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "witnesses/61-12-6.bin": {
+    "blocks": 187470,
+    "sha256": "f65038042a3bc13498221af3c643e3a5dc38ddf8673e7ae9a476b0e04217b918",
+    "LJCR_bound": 187936,
+    "credit": "Product construction"
+  },
+  "witnesses/65-17-7.bin": {
+    "blocks": 182341,
+    "sha256": "384a2469d7e57c662dba5c2e2ceede14a1cd9f7817b8c667dd2c5b8d96478feb",
+    "LJCR_bound": 183815,
+    "credit": "Product construction"
+  },
+  "witnesses/66-13-6.bin": {
+    "blocks": 184996,
+    "sha256": "1853fef2cb42e93177e63a61385814b670063d5bc3ad2ceca8dc2d3d7c9af6e1",
+    "LJCR_bound": 186439,
+    "credit": "Product construction"
+  },
+  "witnesses/68-18-7.bin": {
+    "blocks": 173096,
+    "sha256": "d8d90a93d67aa0c663dd44536196a696d79d554100df3d9fc10160c3a2d5a190",
+    "LJCR_bound": 174239,
+    "credit": "Product construction"
+  },
+  "witnesses/75-10-5.bin": {
+    "blocks": 166692,
+    "sha256": "e0c13c9a932874de68c0fa749ec3f80fd9545fd090c67bd7fe792e6c7c0d3582",
+    "LJCR_bound": 166799,
+    "credit": "Product construction"
+  },
+  "witnesses/77-25-8.bin": {
+    "blocks": 159179,
+    "sha256": "8ff9b8e0d006553d5f50e2fbdbb931a5de2a7e503b2c8a4a09a44bae0ff66cd8",
+    "LJCR_bound": 179223,
+    "credit": "Product construction"
+  },
+  "witnesses/79-21-7.bin": {
+    "blocks": 147708,
+    "sha256": "422c01b0f8dd073d0a4455e474f1be1894e5a92dbb332b1b271ccc7e3454feea",
+    "LJCR_bound": 165213,
+    "credit": "Product construction"
+  },
+  "witnesses/80-16-6.bin": {
+    "blocks": 150732,
+    "sha256": "631d1c6c93028d41919c7d7f9f13c906c2b4b053ec4bf273c624291d3e4d2c0d",
+    "LJCR_bound": 155960,
+    "credit": "Product construction"
+  },
+  "witnesses/81-11-5.bin": {
+    "blocks": 147570,
+    "sha256": "39123b68227760a14ed2650af3bcfd28b2ececf588bb2fdebbd4d2f38b333bd7",
+    "LJCR_bound": 148763,
+    "credit": "Product construction"
+  },
+  "witnesses/81-23-7.bin": {
+    "blocks": 88484,
+    "sha256": "741719354aa735ed6eac1d11a139b10081a05beb326b1450748ea3accce6199c",
+    "LJCR_bound": 88505,
+    "credit": "Product construction"
+  },
+  "witnesses/86-23-7.bin": {
+    "blocks": 139766,
+    "sha256": "2f2f5048443dcdbd2cc340eb9dc058ee3e36877f7f7e477b596c7804bd3e2756",
+    "LJCR_bound": 153683,
+    "credit": "Product construction"
+  },
+  "witnesses/92-7-4.bin": {
+    "blocks": 131102,
+    "sha256": "b733831b096713513f11484840f0380d6a4b64589b5d40added57411500824d1",
+    "LJCR_bound": 132580,
+    "credit": "Product construction"
+  },
+  "94-13-5.bin": {
+    "blocks": 125236,
+    "sha256": "2dda8c9b525166225c3380e837c88d2f6464565d8d66f52b681909dafcfb430a",
+    "LJCR_bound": 129337,
+    "credit": "Product construction"
+  },
+  "base-11-4.json": {
+    "sha256": "000c7a106beb0bc6a565b3272006924ab889235247e9c8f256403c16d4f0dc19",
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "base-13-5.json": {
+    "sha256": "2b75411babf6ac85edccac521b8bdd7051908ab195a6217d1abb1f54ce121adc",
+    "credit": "Jan de Heer and Steve Muir"
+  },
+  "base-5-2.json": {
+    "sha256": "da4e50fc2b78db82815bde9679f3eb9357e117c300404f9dd7887e0761e61363",
+    "credit": "Michael Dambmann"
+  },
+  "base-8-3.json": {
+    "sha256": "46b595afb0e1ed6151adc3b599e593ed572277540c74d91d78e9219716c8d984",
+    "credit": "Jan de Heer and Steve Muir"
+  }
+}

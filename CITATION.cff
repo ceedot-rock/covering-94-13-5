@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite this construction and its underlying La Jolla data."
-title: "A 125,236-block covering for C(94, 13, 5)"
-version: "1.0.0"
+title: "Product constructions for covering designs"
+version: "2.0.0"
 authors:
   - family-names: Ptaszenski
     given-names: Corey R.
