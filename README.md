@@ -91,3 +91,11 @@ The verifier checks the distributed file against its digest, reconstructs it fro
 ## Sources and attribution
 
 The four base JSON files are reformatted extracts of Daniel Gordon?s [La Jolla Coverings Repository](https://doi.org/10.5281/zenodo.19735294), covers.json, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The table credits the contributors of each design. The binary file combines and relabels those designs using a standard product construction. The contribution here is the parameter choice, explicit construction, and computational verification. OpenAI Codex assisted with the search, implementation, verification, and writing.
+
+## Update Dec 17, 2026: 108,103 blocks
+
+Certificate: `witnesses/94-13-5-108103.txt` — 108,103 blocks, labels 1..94,
+sha256 de8c501d0f38205158211369c1a3b2f048c21e07cbfe747626dc074a6990129a.
+Verified: 54,891,018 of 54,891,018 five-sets covered, 0 missing, 0 duplicates.
+16.42% under the frozen La Jolla listed bound of 129,337. Live
+coveringrepository.com bound unverified at posting; no live-record claim.
